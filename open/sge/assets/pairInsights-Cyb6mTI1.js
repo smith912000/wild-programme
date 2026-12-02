@@ -1,0 +1,1 @@
+import{q as t}from"./index-DTDIT7Np.js";import{g as f}from"./pairSymbolism-BbPo6NtQ.js";import{t as m}from"./terse-A2TJSHx3.js";const s=Object.keys(t),i=[];for(let o=0;o<s.length;o++)for(let e=o+1;e<s.length;e++){const r=s[o],n=s[e],c=f(r,n);c&&(i.push([`${t[r]}+${t[n]}`,m(c)]),i.push([`${t[n]}+${t[r]}`,m(c)]))}const b=Object.fromEntries(i);export{b as P};
