@@ -13,7 +13,7 @@
     { id: 'sge',     name: 'SGE',             role: 'Stars',     url: 'https://smith912000.github.io/SGE/' },
     { id: 'parser',  name: 'Symbolic Parser', role: 'Tarot',     url: HUB + 'parser/' },
     { id: 'maryada', name: 'Maryada',         role: 'Daily practice', url: HUB + 'maryada/' },
-    { id: 'discord', name: 'Discord',         role: 'The Open Door', url: 'https://discord.gg/jRzKq6Hb6N', external: true },
+    { id: 'discord', name: 'Discord',         role: 'The Open Door', url: 'https://discord.gg/XXzFYFmMvc', external: true },
     { id: 'soon',    name: 'More soon',       role: 'Coming soon', url: null }
   ];
   var me = document.currentScript;
